@@ -1,0 +1,26 @@
+{
+  "_id": "icToggleChatMac2",
+  "_key": "!macros!icToggleChatMac2",
+  "name": "Toggle Improved Chat",
+  "type": "script",
+  "author": null,
+  "img": "modules/improved-chat/icons/chat.svg",
+  "scope": "global",
+  "command": "// Opens Improved Chat, or closes it if it is open.\ngame.modules.get(\"improved-chat\")?.api?.toggle();",
+  "folder": null,
+  "sort": 200000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.345",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": 1765737000000,
+    "modifiedTime": 1765737000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  }
+}

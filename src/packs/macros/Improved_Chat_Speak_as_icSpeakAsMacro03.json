@@ -1,0 +1,26 @@
+{
+  "_id": "icSpeakAsMacro03",
+  "_key": "!macros!icSpeakAsMacro03",
+  "name": "Improved Chat: Speak as…",
+  "type": "script",
+  "author": null,
+  "img": "modules/improved-chat/icons/chat.svg",
+  "scope": "global",
+  "command": "// Opens the Speak as list.\ngame.modules.get(\"improved-chat\")?.api?.speakAs();",
+  "folder": null,
+  "sort": 300000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.345",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": 1765737000000,
+    "modifiedTime": 1765737000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "improved-chat",
+  "title": "Improved Chat",
+  "description": "A floating chat window for any game system: IC / OOC / Rolls / Whispers tabs, editing, formatting, replies, @mentions, reactions with custom emoji, speak as any character, languages, narration, search, session logs and sounds — with the system's own chat cards.",
+  "version": "3.0.0",
+  "authors": [
+    {
+      "name": "Alex",
+      "url": "https://github.com/AlexDE118"
+    }
+  ],
+  "url": "https://github.com/AlexDE118/Improved-Chat",
+  "manifest": "https://github.com/AlexDE118/Improved-Chat/releases/latest/download/module.json",
+  "download": "https://github.com/AlexDE118/Improved-Chat/releases/download/v3.0.0/module.zip",
+  "bugs": "https://github.com/AlexDE118/Improved-Chat/issues",
+  "readme": "https://github.com/AlexDE118/Improved-Chat/blob/main/README.md",
+  "changelog": "https://github.com/AlexDE118/Improved-Chat/blob/main/CHANGELOG.md",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "styles/improved-chat.css"
+  ],
+  "socket": true,
+  "packs": [
+    {
+      "name": "macros",
+      "label": "Improved Chat Macros",
+      "path": "packs/macros",
+      "type": "Macro",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    }
+  ],
+  "relationships": {
+    "recommends": [
+      {
+        "id": "CautiousGamemastersPack",
+        "type": "module",
+        "reason": "Also shows people typing in Foundry's own chat."
+      }
+    ]
+  }
+}

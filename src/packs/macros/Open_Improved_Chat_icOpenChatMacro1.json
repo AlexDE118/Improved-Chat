@@ -1,0 +1,26 @@
+{
+  "_id": "icOpenChatMacro1",
+  "_key": "!macros!icOpenChatMacro1",
+  "name": "Open Improved Chat",
+  "type": "script",
+  "author": null,
+  "img": "modules/improved-chat/icons/chat.svg",
+  "scope": "global",
+  "command": "// Opens Improved Chat (or brings it forward if it is already open).\ngame.modules.get(\"improved-chat\")?.api?.open();",
+  "folder": null,
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.345",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": 1765737000000,
+    "modifiedTime": 1765737000000,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  }
+}

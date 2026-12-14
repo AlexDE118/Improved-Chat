@@ -1,0 +1,12 @@
+{
+  "name": "improved-chat",
+  "private": true,
+  "description": "Improved Chat — a floating chat window for Foundry VTT (development tools only; the module needs no build).",
+  "scripts": {
+    "pack": "fvtt package pack -n macros --in src/packs/macros --out packs",
+    "unpack": "fvtt package unpack -n macros --in packs --out src/packs/macros"
+  },
+  "devDependencies": {
+    "@foundryvtt/foundryvtt-cli": "^3.0.5"
+  }
+}
